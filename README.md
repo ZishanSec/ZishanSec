@@ -1,15 +1,75 @@
-# 💫 About Me:
-### Hey there! 👋 I'm Zishan<br><br>I'm a Computer Science student and aspiring Penetration Tester with a strong interest in cybersecurity, AI security, and security research.<br><br>🔐 Interested in Web Application Security, VAPT, Bug Bounty, and Reverse Engineering.<br><br>🤖 Exploring AI Security, LLM Security, and emerging AI-related vulnerabilities.<br><br>💻 Working with Python, C, C++, JavaScript, Bash, and PowerShell.<br><br>🌐 Exploring Networking, Linux, and Cloud Security.<br><br>🧪 Practicing hands-on security testing, vulnerability research, and CTF challenges.<br><br>📚 Always learning, experimenting, and building new things.<br><br>**"Curiosity drives discovery. Persistence makes it happen."**
+# 👋 Hey, I'm Zishan
 
+### Cybersecurity Researcher | Penetration Tester | AI Security Enthusiast
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Bash Script](https://img.shields.io/badge/bash_script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white) ![DigitalOcean](https://img.shields.io/badge/DigitalOcean-%230167ff.svg?style=for-the-badge&logo=digitalOcean&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white) ![Kubernetes](https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=for-the-badge&logo=kubernetes&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=ZishanSec&theme=dark&hide_border=false&include_all_commits=true&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=ZishanSec&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=ZishanSec&theme=dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
+I'm a Computer Science and Engineering student with a strong interest in cybersecurity and offensive security research. I enjoy exploring how systems work, identifying security weaknesses, and understanding how vulnerabilities can impact real-world applications.
+
+My interests span web application security, bug bounty hunting, AI security, reverse engineering, and network security. I believe in learning through hands-on practice, continuous experimentation, and sharing knowledge with the security community.
 
 ---
-[![](https://komarev.com/ghpvc/?username=ZishanSec&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## 💫 About Me
+
+- 🔐 Focused on **Web Application Security, VAPT, and Bug Bounty Research**.
+- 🤖 Exploring **AI Security, LLM Security, Prompt Injection, and AI-related vulnerabilities**.
+- 🕵️ Interested in **Reconnaissance, Manual Testing, Reverse Engineering, and Vulnerability Research**.
+- 🌐 Exploring **Networking, Linux Administration, and Cloud Security**.
+- 🧪 Practicing hands-on security testing, CTF challenges, and vulnerability analysis.
+- 💻 Enjoy building scripts, experimenting with security tools, and automating tasks.
+- 📚 Always learning, experimenting, and exploring new technologies.
+
+---
+
+## 🛠️ Technical Skills
+
+**Programming & Scripting**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Bash](https://img.shields.io/badge/Bash-121011?style=for-the-badge&logo=gnubash&logoColor=white)
+![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white)
+
+**Cybersecurity & Networking**
+
+![Burp Suite](https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)
+![Cisco](https://img.shields.io/badge/Cisco-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white)
+![MikroTik](https://img.shields.io/badge/MikroTik-293239?style=for-the-badge)
+
+**Cloud & Development Tools**
+
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+
+---
+
+## 📊 GitHub Statistics
+
+![](https://github-readme-stats.shion.dev/api?username=ZishanSec&theme=dark&hide_border=true&include_all_commits=true&count_private=false)
+
+![](https://streak-stats.demolab.com/?user=ZishanSec&theme=dark&hide_border=true)
+
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=ZishanSec&theme=dark&hide_border=true&include_all_commits=true&count_private=false&layout=compact)
+
+---
+
+## 🤝 Connect With Me
+
+[![GitHub](https://img.shields.io/badge/GitHub-ZishanSec-181717?style=for-the-badge&logo=github)](https://github.com/ZishanSec)
+[![Email](https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:zishanuddin58@gmail.com)
+
+---
+
+<p align="center">
+  <i>"Curiosity drives discovery. Persistence makes it happen."</i>
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=ZishanSec&label=Profile%20Views&color=blueviolet&style=flat" alt="Profile Views"/>
+</p>
